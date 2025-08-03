@@ -1,106 +1,137 @@
-😃 Emotion Recognition using Deep Learning
+# Emotion Recognition
 
-<img width="860" height="439" alt="389175415-7cf85eef-9ca7-472c-b092-f2cefafd3d15" src="https://github.com/user-attachments/assets/8a74abc0-6414-4583-bfaa-76ea50bc8d3e" />
+![image](https://github.com/user-attachments/assets/7cf85eef-9ca7-472c-b092-f2cefafd3d15)
 
+## Overview
 
+**Emotion Recognition** is a cutting-edge deep learning project designed to detect and classify human emotions based on facial expressions. Using a Convolutional Neural Network (CNN), the model is trained on the FER2013 dataset and can accurately recognize seven distinct emotions:  
+**Angry**, **Disgust**, **Fear**, **Happy**, **Sad**, **Surprise**, and **Neutral**.
 
-🧠 Overview
-Emotion Recognition is a deep learning-based project that detects and classifies human emotions from facial expressions using a Convolutional Neural Network (CNN). The system is trained on the FER2013 dataset and is capable of recognizing the following seven emotions:
+## Features
 
+- **Real-Time Emotion Detection**: Analyze emotions live using webcam input.  
+- **High Accuracy**: Powered by TensorFlow and trained on a robust dataset.  
+- **User-Friendly Interface**: Simple, intuitive design for seamless interaction.  
 
-😠 Angry 🤢 Disgust 😨 Fear 😄 Happy 😢 Sad 😲 Surprise 😐 Neutral
+## Technologies Used
 
+- **Programming Language**: Python  
+- **Libraries and Frameworks**:  
+  - TensorFlow  
+  - OpenCV  
+  - NumPy  
+  - Matplotlib  
+  - Pandas  
+  - scikit-learn  
 
+---
 
-🔍 Features
-✅ Real-Time Emotion Detection via webcam
-📈 High Accuracy with a pre-trained CNN model using TensorFlow
-🖥️ Simple GUI/CLI Interface for ease of use
-🔧 Custom Training support using FER2013 dataset
+## Quick Start
 
+### Option 1: Automatic Setup (Recommended)
+Run the automated setup script that handles everything:
+```bash
+python setup.py
+```
 
+### Option 2: Manual Setup
 
-🛠️ Tech Stack
- Language: Python
- Libraries/Frameworks:
- TensorFlow
- OpenCV
- NumPy
- Matplotlib
- Pandas
- scikit-learn
+1. **Clone the Repository**:
+   ```bash
+   git clone https://github.com/AnubhavChaturvedi-GitHub/Emotion-Recognition.git
+   cd Emotion-Recognition
+   ```
 
-🚀 Getting Started
+2. **Create a Virtual Environment** *(Optional but Recommended)*:
+   ```bash
+   python -m venv venv
+   source venv/bin/activate  # For Windows: venv\Scripts\activate
+   ```
 
-📦 Option 1: Automatic Setup (Recommended)
+3. **Install Dependencies**:
+   ```bash
+   pip install -r requirements.txt
+   ```
 
-     python setup.py
+4. **Download Dataset** (if needed):
+   ```bash
+   python download_dataset.py
+   ```
 
-🛠️ Option 2: Manual Setup
+---
 
-1. Clone the Repository
-      
-      git clone https://github.com/AnubhavChaturvedi-GitHub/Emotion-Recognition.git
-      
-      cd Emotion-Recognition
+## Usage
 
-3. (Optional) Create Virtual Environment
+### Basic Face Detection
+Start the webcam-based face detection system:
+```bash
+python main.py
+```
 
-      python -m venv venv
-      
-      source venv/bin/activate      Windows: venv\Scripts\activate
+### Emotion Recognition
+Start the webcam-based emotion detection system:
+```bash
+python main_with_emotion.py
+```
 
-5. Install Dependencies
+### Test the Model
+Test the trained model with dummy data:
+```bash
+python test_model.py
+```
 
-      pip install -r requirements.txt
-      
-6.  Download Dataset
+### Train New Model
+Train the CNN model on the FER2013 dataset:
+```bash
+python model_maker.py
+```
 
-      python download_dataset.py
+---
+![image](https://github.com/user-attachments/assets/cc596ba5-18c9-4a21-9fa4-c6e4b2ffcc68)
 
-      
-🧪 Usage Guide
-▶️ Real-Time Emotion Recognition
+## Troubleshooting
 
-    python main_with_emotion.py
+### Common Issues and Solutions
 
-🎥 Webcam-Based Face Detection Only
+1. **"No such file or directory: 'fer2013.csv'"**
+   - **Solution**: Run `python download_dataset.py` or manually download from Kaggle
+   - **Alternative**: The model file `emotion_model.h5` is already included, so you can skip training
 
-    python main.py
+2. **Webcam not opening**
+   - **Solution**: Check if webcam is connected and not used by other applications
+   - **Alternative**: Try changing the camera index in the code (e.g., `cv2.VideoCapture(1)`)
 
-🧬 Test the Pretrained Model
+3. **Model loading errors**
+   - **Solution**: Run `python test_model.py` to verify model integrity
+   - **Alternative**: Retrain the model with `python model_maker.py`
 
-    python test_model.py
+4. **Import errors**
+   - **Solution**: Install dependencies with `pip install -r requirements.txt`
+   - **Alternative**: Install packages individually as needed
 
-📚 Train the CNN Model
+### Performance Tips
 
-    python model_maker.py
+- **GPU Acceleration**: Install TensorFlow-GPU for better performance
+- **Camera Quality**: Better lighting and camera quality improve accuracy
+- **Face Position**: Position your face clearly in the camera view
 
+---
 
-🛠️ Troubleshooting
+## Contributing
 
+Contributions are welcome! If you have any ideas for improvements or new features, feel free to submit an issue or open a pull request.
 
-| Issue                   | Solution                                                                   |
-| ----------------------- | -------------------------------------------------------------------------- |
-| `fer2013.csv` not found | Run `python download_dataset.py` or manually download it                   |
-| Webcam not working      | Ensure camera is connected or change index (e.g. `cv2.VideoCapture(1)`)    |
-| Model loading errors    | Run `python test_model.py` to check model or retrain with `model_maker.py` |
-| Import/Module errors    | Reinstall packages using `pip install -r requirements.txt`                 |
+---
 
+## License
 
+This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
 
+---
 
-💡 Tips for Best Performance
-Use TensorFlow-GPU for faster training
-Use a high-quality webcam with good lighting
-Keep your face centered and clearly visible
+## Acknowledgements
 
+- **FER2013 Dataset**: A publicly available dataset for emotion recognition.  
+- **OpenCV**: For real-time video processing.  
+- **TensorFlow**: For deep learning model training and inference.  
 
-
-🤝 Contributing
-We welcome contributions! Feel free to fork the repo, submit issues, or create pull requests to improve the project.
-
-
-
-📌 License
-This project is for educational and research purposes only. Dataset and models are sourced from publicly available repositories under their respective licenses.
