@@ -1,6 +1,7 @@
 😃 Emotion Recognition using Deep Learning
 
-<img width="860" height="439" alt="389175415-7cf85eef-9ca7-472c-b092-f2cefafd3d15" src="https://github.com/user-attachments/assets/e83cb466-a9e9-43d8-9972-e852daac3e4b" />
+<img width="860" height="439" alt="389175415-7cf85eef-9ca7-472c-b092-f2cefafd3d15" src="https://github.com/user-attachments/assets/8a74abc0-6414-4583-bfaa-76ea50bc8d3e" />
+
 
 
 🧠 Overview
