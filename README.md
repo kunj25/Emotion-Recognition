@@ -125,7 +125,8 @@ Contributions are welcome! If you have any ideas for improvements or new feature
 
 ## License
 
-This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
+This project is for educational and research purposes only. Dataset and models are sourced from publicly available repositories under their respective licenses.
+
 
 ---
 
